@@ -1,9 +1,9 @@
-# Лабораторная работа № 3. Метод ближайших соседей и подбор K
+# ЛР 3. Метод ближайших соседей
 
-Подготовить данные и разделить их на обучение и тест. Оценить KNN с исходным числом соседей. Подобрать K с помощью GridSearchCV и RandomizedSearchCV, применив как минимум две стратегии кросс-валидации. Сравнить качество на тестовой выборке.
+Задача — определить вид пингвина методом ближайших соседей. Для подбора числа соседей используются GridSearchCV и RandomizedSearchCV с двумя способами кросс-валидации.
 
-[Полное задание в методичке](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO__KNN) · [Отчёт Jupyter](report.ipynb)
+[Задание на сайте курса](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO__KNN) · [Отчёт в Jupyter](report.ipynb)
 
-## Данные
+При подборе во всех четырёх случаях лучшим оказалось K = 1. На тесте модель с одним соседом ошиблась один раз. С исходным K = 5 она верно определила вид всех 69 пингвинов.
 
-[penguins.csv](penguins.csv) — локальная копия [Palmer Penguins](https://allisonhorst.github.io/palmerpenguins/).
+Файл [penguins.csv](penguins.csv) взят из набора [Palmer Penguins](https://allisonhorst.github.io/palmerpenguins/).

@@ -1,9 +1,9 @@
-# Лабораторная работа № 2. Предобработка данных
+# ЛР 2. Предобработка данных
 
-Выбрать данные с пропусками и категориальными признаками. Показать заполнение пропусков, кодирование категорий и масштабирование числовых признаков.
+В таблице с измерениями пингвинов нужно заполнить пропуски, закодировать категории и сравнить два способа масштабирования числовых признаков.
 
-[Полное задание в методичке](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO__MISSING) · [Отчёт Jupyter](report.ipynb)
+[Задание на сайте курса](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO__MISSING) · [Отчёт в Jupyter](report.ipynb)
 
-## Данные
+Пропуски встретились в 11 строках. После заполнения сохранились все 344 наблюдения. В итоговую таблицу вошли четыре измерения и пять бинарных столбцов для пола и острова.
 
-[penguins.csv](penguins.csv) — локальная копия [Palmer Penguins](https://allisonhorst.github.io/palmerpenguins/).
+Файл [penguins.csv](penguins.csv) взят из набора [Palmer Penguins](https://allisonhorst.github.io/palmerpenguins/).

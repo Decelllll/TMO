@@ -1,9 +1,9 @@
-# Лабораторная работа № 5. Бэггинг и бустинг
+# ЛР 5. Бэггинг и бустинг
 
-Подготовить данные и обучить две модели из семейства бэггинга, AdaBoost и градиентный бустинг. Сравнить модели на одном тестовом наборе по выбранной метрике.
+Задание — сравнить четыре ансамбля на одном тестовом наборе. В отчёте это бэггинг деревьев, случайный лес, AdaBoost и градиентный бустинг. Метрика сравнения — F1-macro.
 
-[Полное задание в методичке](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO_ENSEMBLES_1) · [Отчёт Jupyter](report.ipynb)
+[Задание на сайте курса](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO_ENSEMBLES_1) · [Отчёт в Jupyter](report.ipynb)
 
-## Данные
+Из 69 пингвинов AdaBoost правильно определил вид у 66. У остальных трёх моделей на этом разбиении ошибок не было.
 
-[penguins.csv](penguins.csv) — локальная копия [Palmer Penguins](https://allisonhorst.github.io/palmerpenguins/).
+Файл [penguins.csv](penguins.csv) взят из набора [Palmer Penguins](https://allisonhorst.github.io/palmerpenguins/).

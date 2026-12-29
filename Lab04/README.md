@@ -1,9 +1,9 @@
-# Лабораторная работа № 4. Линейные модели, SVM и дерево решений
+# ЛР 4. Логистическая регрессия, SVM и дерево решений
 
-Подготовить выборки и обучить линейную модель, SVM и дерево решений. Сравнить модели по двум метрикам, показать важность признаков и визуализировать дерево или выписать его правила.
+Три модели решают одну задачу — определяют вид пингвина по его измерениям и полу. По заданию нужно сравнить accuracy и F1-macro, построить дерево и показать важность признаков.
 
-[Полное задание в методичке](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO_TREES) · [Отчёт Jupyter](report.ipynb)
+[Задание на сайте курса](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO_TREES) · [Отчёт в Jupyter](report.ipynb)
 
-## Данные
+Регрессия и SVM верно определили вид всех 69 пингвинов в тесте. Дерево ошиблось один раз. На схеме видно, что первое разбиение проходит по длине ласта с порогом 206,5 мм.
 
-[penguins.csv](penguins.csv) — локальная копия [Palmer Penguins](https://allisonhorst.github.io/palmerpenguins/).
+Файл [penguins.csv](penguins.csv) взят из набора [Palmer Penguins](https://allisonhorst.github.io/palmerpenguins/).

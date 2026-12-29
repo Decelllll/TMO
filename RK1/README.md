@@ -1,22 +1,12 @@
-# РК № 1. Корреляционный анализ
+# РК 1. Корреляции в Heart Disease
 
-Катков Д. А., ИУ3С-52Б. Вариант 4, задача № 1, набор данных № 4.
+Вариант 4, задача 1. По заданию нужно разобраться с пропусками, посчитать корреляции и выбрать признаки, которые стоит проверить в модели.
 
-[Задание](https://github.com/ugapanyuk/courses_current/wiki/TMO_RK_1) · [Ноутбук](RK1.ipynb) · [Отчёт](RK1.pdf)
+[Задание на сайте курса](https://github.com/ugapanyuk/courses_current/wiki/TMO_RK_1) · [Ноутбук](RK1.ipynb) · [Отчёт в PDF](RK1.pdf)
 
-## Задание
-
-Для варианта 4 выполнить задачу № 1 на наборе данных № 4. Обработать пропуски, рассчитать корреляции и оценить, какие признаки могут пригодиться для построения модели.
+В исходной таблице 1 025 строк и ни одной пустой ячейки. При сверке с данными UCI оказалось, что за значениями `ca = 4` и `thal = 0` скрываются пропуски. После удаления таких записей и полных повторов для расчёта корреляций осталось 296 строк.
 
 ## Данные
 
-- [heart.csv](heart.csv) из [Heart Disease Dataset](https://www.kaggle.com/datasets/johnsmith88/heart-disease-dataset), David Lapp, Kaggle. По этой таблице рассчитаны корреляции.
-- [processed.cleveland.data](processed.cleveland.data) из [Heart Disease](https://doi.org/10.24432/C52P4X), A. Janosi, W. Steinbrunn, M. Pfisterer, R. Detrano, UCI, 1989. Файл без изменений, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). По нему проверены коды пропусков и значения целевого признака.
-
-## Запуск
-
-Python 3.12, Jupyter. Оба файла данных лежат рядом с ноутбуком. Команду для установки библиотек нужно выполнить в папке `RK1`.
-
-```bash
-python -m pip install -r requirements.txt
-```
+- [heart.csv](heart.csv) — таблица для расчётов. [Heart Disease Dataset, David Lapp](https://www.kaggle.com/datasets/johnsmith88/heart-disease-dataset)
+- [processed.cleveland.data](processed.cleveland.data) — исходная таблица Cleveland для сверки. A. Janosi, W. Steinbrunn, M. Pfisterer, R. Detrano, 1989. [UCI Heart Disease](https://doi.org/10.24432/C52P4X) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)

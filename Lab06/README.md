@@ -1,9 +1,9 @@
-# Лабораторная работа № 6. Стекинг и многослойный персептрон
+# ЛР 6. Стекинг и многослойный персептрон
 
-Подготовить выборки, обучить стекинг и многослойный персептрон. Сравнить их качество по выбранной метрике. В задании также предложено дополнительное исследование методов МГУА для регрессии.
+На тех же данных о пингвинах нужно сравнить стекинг и многослойный персептрон по F1-macro.
 
-[Полное задание в методичке](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO_ENSEMBLES_2) · [Отчёт Jupyter](report.ipynb)
+[Задание на сайте курса](https://github.com/ugapanyuk/courses_current/wiki/LAB_TMO_ENSEMBLES_2) · [Отчёт в Jupyter](report.ipynb)
 
-## Данные
+В стекинге итоговый прогноз строится по ответам трёх моделей. У персептрона два скрытых слоя на 16 и 8 нейронов. На выбранных 69 тестовых примерах у обоих методов F1-macro равен 1.
 
-[penguins.csv](penguins.csv) — локальная копия [Palmer Penguins](https://allisonhorst.github.io/palmerpenguins/).
+Файл [penguins.csv](penguins.csv) взят из набора [Palmer Penguins](https://allisonhorst.github.io/palmerpenguins/).
